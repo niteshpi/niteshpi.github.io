@@ -185,6 +185,12 @@
             margin-bottom: 2rem;
         }
 
+        .hero p.hero-seeking {
+            font-size: 1.05rem;
+            color: var(--secondary-color);
+            margin-top: -1rem;
+        }
+
         .cta-buttons {
             display: flex;
             gap: 1rem;
@@ -684,7 +690,6 @@
             <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
-            <li><a href="#blogs">Blogs</a></li>
             <li><a href="#contact">Contact</a></li>
             <li class="nav-dropdown">
                 <button type="button" class="nav-dropdown-toggle" aria-haspopup="true">Resume ▾</button>
@@ -701,6 +706,7 @@
         <div class="hero-content">
             <h1>Hi, I'm Nitesh Kumar Pipralia 👋</h1>
             <p>ML Systems & Compiler Engineer | MS ECE @ UW–Madison | Ex-AMD AI Group | IIT Bombay</p>
+            <p class="hero-seeking">Seeking Summer 2027 internships in ML systems, compilers and GPU performance.</p>
             <div class="cta-buttons">
                 <a href="#projects" class="btn btn-primary">View My Work</a>
                 <a href="Nitesh_Pipralia_Resume.pdf" class="btn" target="_blank" rel="noopener">Full Resume</a>
@@ -800,7 +806,7 @@
             <div class="project-card">
                 <h3>GPU-Accelerated Exact Vector Search</h3>
                 <p class="project-meta">UW–Madison · High Performance Computing · Fall 2026</p>
-                <p>Exact k-nearest-neighbor search on SIFT1M (1M × 128-d), built by a 5-member team in six versions from serial C++ to CUDA Tensor Cores, reaching 70.5K queries/s, 2.5× FAISS's exact GPU search. I wrote the tiled-GEMM CUDA kernels: 34.5× over naive CUDA at 9.2 TFLOP/s, within 1.25× of cuBLAS.</p>
+                <p>Exact k-nearest-neighbor search on SIFT1M (1M × 128-d), built by a 5-member team in six versions from serial C++ to CUDA Tensor Cores, reaching 70.5K queries/s, 2.5× faster than FAISS's exact GPU search. I wrote the tiled-GEMM CUDA kernels: 34.5× over naive CUDA at 9.2 TFLOP/s, within 1.25× of cuBLAS.</p>
                 <div class="tech-tags">
                     <span class="tech-tag">CUDA</span>
                     <span class="tech-tag">Tensor Cores</span>
@@ -824,7 +830,7 @@
                     <span class="tech-tag">BFloat16 / BFP16</span>
                     <span class="tech-tag">GenAI</span>
                 </div>
-                <a href="https://www.amd.com/en/developer/resources/ryzen-ai-software.html" class="btn" style="display: inline-block;" target="_blank" rel="noopener">Learn More →</a>
+                <a href="https://www.amd.com/en/developer/resources/ryzen-ai-software.html" class="btn" style="display: inline-block;" target="_blank" rel="noopener">Public Info on Project →</a>
             </div>
 
             <div class="project-card">
@@ -910,15 +916,6 @@
                     <span class="skill-item">Xilinx ZC706 / DE0-Nano FPGA</span>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Blogs Section -->
-    <section id="blogs" class="projects">
-        <h2>Latest Blogs</h2>
-        <div class="about-content" style="display: flex; flex-direction: column; align-items: center; gap: 1.5rem; text-align: center;">
-            <p style="max-width: 700px; color: var(--text-secondary);">Do you really want to read the latest blogs?</p>
-            <a href="blogs.html" class="btn btn-primary" style="max-width: 220px;">Go to Blogs →</a>
         </div>
     </section>
 
