@@ -774,11 +774,12 @@
             <div class="project-card featured">
                 <h3>GPU-Accelerated Exact Vector Search</h3>
                 <p class="project-meta">UW–Madison · High Performance Computing (Prof. Tsung-Wei Huang) · Fall 2026 · 5-member team</p>
-                <p>An exact k-nearest-neighbor search engine on SIFT1M (1M × 128-d vectors), taken through six versions from serial C++ to CUDA Tensor Cores, with each speedup explained by a roofline model. L2 distance is rewritten as a tiled GEMM in CUDA with shared-memory tiling, 8×8 register blocking, float4 vectorized loads and double buffering. Profiling with Nsight Compute raised arithmetic intensity from 0.74 to 32.7 FLOP/byte, at 82% of DRAM bandwidth, without changing recall.</p>
+                <p>Exact k-nearest-neighbor search on SIFT1M (1M × 128-d vectors), built as a sequence of versions that each change one thing: serial C++, OpenMP, naive CUDA, a tiled GEMM, a fused top-k, and Tensor Cores (WMMA, FP16). Each speedup is explained with a roofline model and Nsight Compute profiles. At 10,000 queries the team's fastest version reaches 70,499 queries/s, 4,290× the serial version and 2.5× FAISS's exact GPU search, with no loss of exactness.</p>
+                <p><strong style="color: var(--text-primary);">My part:</strong> the v4 tiled CUDA kernels and their tuning harness. I rewrote L2 distance as a tiled GEMM with shared-memory tiling, 8×8 register blocking, float4 vectorized loads and double buffering, raising arithmetic intensity from 0.74 to 32.7 FLOP/byte at 82% of DRAM bandwidth.</p>
                 <div class="stat-row">
-                    <div class="stat"><strong>34.5×</strong><span>over naive CUDA (13.9K queries/s)</span></div>
-                    <div class="stat"><strong>9.2 TFLOP/s</strong><span>50% of FP32 peak</span></div>
-                    <div class="stat"><strong>1.25×</strong><span>of cuBLAS SGEMM</span></div>
+                    <div class="stat"><strong>34.5×</strong><span>my v4 kernel over naive CUDA</span></div>
+                    <div class="stat"><strong>9.2 TFLOP/s</strong><span>my v4 kernel, 50% of FP32 peak, within 1.25× of cuBLAS</span></div>
+                    <div class="stat"><strong>4,290×</strong><span>team's fastest version over serial C++</span></div>
                 </div>
                 <div class="tech-tags">
                     <span class="tech-tag">CUDA</span>
@@ -787,8 +788,12 @@
                     <span class="tech-tag">Nsight Compute</span>
                     <span class="tech-tag">Roofline Model</span>
                     <span class="tech-tag">GEMM</span>
+                    <span class="tech-tag">OpenMP</span>
                 </div>
-                <!-- GPU_PROJECT_LINKS: add GitHub / report links here -->
+                <div class="project-links">
+                    <a href="https://github.com/gpu-vecsearch/GPU-vector-search" class="btn" target="_blank" rel="noopener">GitHub Repo →</a>
+                    <a href="reports/gpu-vector-search-report.pdf" class="btn" target="_blank" rel="noopener">Project Report (PDF) →</a>
+                </div>
             </div>
 
             <div class="project-card">
