@@ -218,7 +218,7 @@
 
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
             gap: 2rem;
         }
 
@@ -367,35 +367,6 @@
             display: flex;
             gap: 0.75rem;
             flex-wrap: wrap;
-        }
-
-        .stat-row {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 0.75rem;
-            margin-bottom: 1rem;
-        }
-
-        .stat {
-            background: rgba(0, 168, 119, 0.1);
-            border-radius: 6px;
-            padding: 0.5rem;
-            text-align: center;
-        }
-
-        .stat strong {
-            display: block;
-            color: var(--secondary-color);
-            font-size: 1.2rem;
-        }
-
-        .stat span {
-            color: var(--text-secondary);
-            font-size: 0.75rem;
-        }
-
-        .project-card.featured {
-            grid-column: 1 / -1;
         }
 
         /* Skills Section */
@@ -620,10 +591,6 @@
                 grid-template-columns: 1fr;
             }
 
-            .stat-row {
-                grid-template-columns: 1fr;
-            }
-
             nav {
                 flex-direction: column;
                 gap: 0.5rem;
@@ -667,7 +634,7 @@
             <li><a href="#skills">Skills</a></li>
             <li><a href="#blogs">Blogs</a></li>
             <li><a href="#contact">Contact</a></li>
-            <li><a href="https://drive.google.com/file/d/1rJ1y02mySm1ECNujfkfVi55Toe28YvMx/view?usp=sharing" target="_blank">Resume</a></li>
+            <li><a href="Nitesh_Pipralia_Resume.pdf" target="_blank">Resume</a></li>
         </ul>
     </nav>
 
@@ -678,7 +645,7 @@
             <p>ML Systems & Compiler Engineer | MS ECE @ UW–Madison | Ex-AMD AI Group | IIT Bombay</p>
             <div class="cta-buttons">
                 <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="https://drive.google.com/file/d/1rJ1y02mySm1ECNujfkfVi55Toe28YvMx/view?usp=sharing" class="btn" target="_blank" rel="noopener">View Resume</a>
+                <a href="Nitesh_Pipralia_Resume.pdf" class="btn" target="_blank" rel="noopener">View Resume</a>
                 <a href="#contact" class="btn">Get In Touch</a>
             </div>
         </div>
@@ -771,28 +738,19 @@
     <section id="projects" class="projects">
         <h2>Featured Projects</h2>
         <div class="projects-grid">
-            <div class="project-card featured">
+            <div class="project-card">
                 <h3>GPU-Accelerated Exact Vector Search</h3>
-                <p class="project-meta">UW–Madison · High Performance Computing (Prof. Tsung-Wei Huang) · Fall 2026 · 5-member team</p>
-                <p>Exact k-nearest-neighbor search on SIFT1M (1M × 128-d vectors), built as a sequence of versions that each change one thing: serial C++, OpenMP, naive CUDA, a tiled GEMM, a fused top-k, and Tensor Cores (WMMA, FP16). Each speedup is explained with a roofline model and Nsight Compute profiles. At 10,000 queries the team's fastest version reaches 70,499 queries/s, 4,290× the serial version and 2.5× FAISS's exact GPU search, with no loss of exactness.</p>
-                <p><strong style="color: var(--text-primary);">My part:</strong> the v4 tiled CUDA kernels and their tuning harness. I rewrote L2 distance as a tiled GEMM with shared-memory tiling, 8×8 register blocking, float4 vectorized loads and double buffering, raising arithmetic intensity from 0.74 to 32.7 FLOP/byte at 82% of DRAM bandwidth.</p>
-                <div class="stat-row">
-                    <div class="stat"><strong>34.5×</strong><span>my v4 kernel over naive CUDA</span></div>
-                    <div class="stat"><strong>9.2 TFLOP/s</strong><span>my v4 kernel, 50% of FP32 peak, within 1.25× of cuBLAS</span></div>
-                    <div class="stat"><strong>4,290×</strong><span>team's fastest version over serial C++</span></div>
-                </div>
+                <p class="project-meta">UW–Madison · High Performance Computing · Fall 2026</p>
+                <p>Exact k-nearest-neighbor search on SIFT1M (1M × 128-d), built by a 5-member team in six versions from serial C++ to CUDA Tensor Cores, reaching 70.5K queries/s, 2.5× FAISS's exact GPU search. I wrote the tiled-GEMM CUDA kernels: 34.5× over naive CUDA at 9.2 TFLOP/s, within 1.25× of cuBLAS.</p>
                 <div class="tech-tags">
                     <span class="tech-tag">CUDA</span>
-                    <span class="tech-tag">C++</span>
                     <span class="tech-tag">Tensor Cores</span>
                     <span class="tech-tag">Nsight Compute</span>
                     <span class="tech-tag">Roofline Model</span>
-                    <span class="tech-tag">GEMM</span>
-                    <span class="tech-tag">OpenMP</span>
                 </div>
                 <div class="project-links">
-                    <a href="https://github.com/gpu-vecsearch/GPU-vector-search" class="btn" target="_blank" rel="noopener">GitHub Repo →</a>
-                    <a href="reports/gpu-vector-search-report.pdf" class="btn" target="_blank" rel="noopener">Project Report (PDF) →</a>
+                    <a href="https://github.com/gpu-vecsearch/GPU-vector-search" class="btn" target="_blank" rel="noopener">GitHub →</a>
+                    <a href="reports/gpu-vector-search-report.pdf" class="btn" target="_blank" rel="noopener">Report →</a>
                 </div>
             </div>
 
