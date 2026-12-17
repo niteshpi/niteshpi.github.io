@@ -3,7 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nitesh Pi - Developer Portfolio</title>
+    <title>Nitesh Kumar Pipralia - ML Systems & Compiler Engineer</title>
+    <meta name="description" content="Nitesh Kumar Pipralia: ML Systems and Compiler Engineer, MS ECE student at UW–Madison, ex-AMD. AI compilers, NPU runtimes, GPU/CUDA performance.">
+    <meta property="og:title" content="Nitesh Kumar Pipralia - ML Systems & Compiler Engineer">
+    <meta property="og:description" content="MS ECE @ UW–Madison · 6 years at AMD building AI compilers for Ryzen AI NPUs · GPU & CUDA performance engineering.">
+    <meta property="og:image" content="https://niteshpi.github.io/profile.jpg">
+    <meta property="og:url" content="https://niteshpi.github.io/">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d1117'/><text x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2358a6ff'>NP</text></svg>">
     <style>
         * {
             margin: 0;
@@ -124,7 +131,6 @@
             font-size: 1.3rem;
             color: var(--text-secondary);
             margin-bottom: 2rem;
-            white-space: nowrap;
         }
 
         .cta-buttons {
@@ -271,6 +277,125 @@
             padding: 0.25rem 0.75rem;
             border-radius: 20px;
             font-size: 0.8rem;
+        }
+
+        /* Experience Section */
+        .experience {
+            background: var(--light-bg);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding-left: 2rem;
+            border-left: 2px solid rgba(88, 166, 255, 0.3);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: calc(-2rem - 7px);
+            top: 0.4rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--secondary-color);
+            box-shadow: 0 0 0 4px rgba(0, 168, 119, 0.2);
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.25rem 1rem;
+            align-items: baseline;
+        }
+
+        .timeline-item h3 {
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+
+        .timeline-date {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .timeline-org {
+            color: var(--text-primary);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item ul {
+            color: var(--text-secondary);
+            padding-left: 1.2rem;
+        }
+
+        .timeline-item li {
+            margin-bottom: 0.4rem;
+        }
+
+        .subsection-title {
+            max-width: 900px;
+            margin: 0 auto 1.5rem;
+            color: var(--text-primary);
+            font-size: 1.4rem;
+        }
+
+        .subsection-title:not(:first-of-type) {
+            margin-top: 3.5rem;
+        }
+
+        .project-meta {
+            color: var(--secondary-color);
+            font-size: 0.85rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat {
+            background: rgba(0, 168, 119, 0.1);
+            border-radius: 6px;
+            padding: 0.5rem;
+            text-align: center;
+        }
+
+        .stat strong {
+            display: block;
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+        }
+
+        .stat span {
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+        }
+
+        .project-card.featured {
+            grid-column: 1 / -1;
         }
 
         /* Skills Section */
@@ -495,6 +620,26 @@
                 grid-template-columns: 1fr;
             }
 
+            .stat-row {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 0.5rem;
+                padding: 0.75rem 1rem;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.5rem 1rem;
+            }
+
+            .hero {
+                margin-top: 110px;
+            }
+
             .cta-buttons {
                 flex-direction: column;
                 align-items: center;
@@ -517,6 +662,7 @@
         <a href="#" class="logo">Nitesh Pipralia</a>
         <ul>
             <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#blogs">Blogs</a></li>
@@ -529,10 +675,10 @@
     <section class="hero">
         <div class="hero-content">
             <h1>Hi, I'm Nitesh Kumar Pipralia 👋</h1>
-            <p>Senior ML Systems Design Engineer | Deep Learning & AI Compiler Enthusiast | IIT Bombay</p>
+            <p>ML Systems & Compiler Engineer | MS ECE @ UW–Madison | Ex-AMD AI Group | IIT Bombay</p>
             <div class="cta-buttons">
                 <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="https://drive.google.com/file/d/1rJ1y02mySm1ECNujfkfVi55Toe28YvMx/view?usp=sharing" download class="btn">Download Resume</a>
+                <a href="https://drive.google.com/file/d/1rJ1y02mySm1ECNujfkfVi55Toe28YvMx/view?usp=sharing" class="btn" target="_blank" rel="noopener">View Resume</a>
                 <a href="#contact" class="btn">Get In Touch</a>
             </div>
         </div>
@@ -543,12 +689,80 @@
         <h2>About Me</h2>
         <div class="about-content">
             <div class="about-text">
-                <p>I'm a Senior ML Systems Design Engineer at AMD with 5+ years of experience in deep learning, compiler optimization, and AI hardware acceleration. My passion lies in bridging the gap between advanced AI models and efficient hardware execution.</p>
-                <p>My expertise spans across developing Windows AI Compiler for AMD Ryzen AI processors, implementing transformer models on AMD NPUs/AI Engine devices, and designing algorithms for efficient neural network deployment. I hold a B.Tech in Electrical Engineering from IIT Bombay.</p>
-                <p>I'm particularly interested in Deep Neural Networks, Generative AI, and Compilers for Hardware Acceleration.</p>
+                <p>I'm an ML Systems and Compiler Engineer, currently pursuing a Master of Science in Electrical and Computer Engineering at the University of Wisconsin–Madison, where I also work as a Teaching Assistant for Digital Systems Fundamentals (ECE 352) and Introduction to Robotics (ME 439).</p>
+                <p>Before that, I spent six years in AMD's AI Group, most recently as a Senior ML Systems Design Engineer. I built the Windows AI Compiler that runs deep neural networks on AMD Ryzen AI processors with XDNA NPUs for Microsoft's Copilot+, and deployed transformer and sparse CNN models on AMD AI Engine devices. I hold a B.Tech with Honours in Electrical Engineering from IIT Bombay.</p>
+                <p>These days I'm going deeper into GPU performance engineering with CUDA. I'm particularly interested in Deep Neural Networks, Generative AI, and Compilers for Hardware Acceleration.</p>
             </div>
             <div class="about-image">
                 <img src="profile.jpg" alt="Nitesh Kumar Pipralia" style="width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 102, 204, 0.2);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <h2>Experience & Education</h2>
+        <h3 class="subsection-title">Work Experience</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <h3>Senior ML Systems Design Engineer</h3>
+                    <span class="timeline-date">Jul 2024 – Aug 2026</span>
+                </div>
+                <p class="timeline-org">AMD India · Artificial Intelligence Group</p>
+                <ul>
+                    <li>Contributed to the Windows AI Compiler, built on MLIR, which runs deep neural networks on AMD Ryzen AI processors with XDNA NPUs for Microsoft's Copilot+.</li>
+                    <li>Developed an ONNX model parser and a generalized pattern matcher for operator fusion and custom operators using ONNX Runtime; ran accuracy analysis for GenAI models.</li>
+                    <li>Designed tiling and dataflow scheduling algorithms for quantized ML workloads on Ryzen AI NPUs, including kernel mapping and L1/L2 buffer allocation.</li>
+                    <li>Worked with architects and runtime engineers to turn operator performance requirements, including BFloat16 and BFP16 data types, into compiler strategies.</li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <h3>Software Engineer I & II</h3>
+                    <span class="timeline-date">Jul 2020 – Jun 2024</span>
+                </div>
+                <p class="timeline-org">AMD India · Artificial Intelligence Group</p>
+                <ul>
+                    <li>Implemented and optimized transformer models on AMD AI Engine devices with the open-source TVM compiler, improving throughput and cutting power significantly.</li>
+                    <li>Developed compiler and kernel support for sparse CNN deployment on AI Engines.</li>
+                    <li>Contributed to the release of Vitis Model Composer and maintained the regression setup for AIE Synthesizer (Vitis DSP Library).</li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <h3>Software Intern</h3>
+                    <span class="timeline-date">May 2019 – Jul 2019</span>
+                </div>
+                <p class="timeline-org">Xilinx India</p>
+                <ul>
+                    <li>Built a minutiae-matching fingerprint verification system in C++ for High Level Synthesis, from image enhancement through minutiae extraction, and verified the RTL from Vivado HLS.</li>
+                </ul>
+            </div>
+        </div>
+
+        <h3 class="subsection-title">Education</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <h3>MS, Electrical and Computer Engineering</h3>
+                    <span class="timeline-date">Sep 2026 – May 2028</span>
+                </div>
+                <p class="timeline-org">University of Wisconsin–Madison</p>
+                <ul>
+                    <li>Coursework: High Performance Computing, Machine Learning</li>
+                    <li>Teaching Assistant: Digital Systems Fundamentals (ECE 352), Introduction to Robotics (ME 439)</li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <h3>B.Tech with Honours, Electrical Engineering</h3>
+                    <span class="timeline-date">Jul 2016 – May 2020</span>
+                </div>
+                <p class="timeline-org">Indian Institute of Technology Bombay · GPA 8.00/10</p>
+                <ul>
+                    <li>Coursework: Digital Image Processing, DSP, Data Structures & Algorithms, Digital Communications, Microprocessors, VLSI Design</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -557,44 +771,65 @@
     <section id="projects" class="projects">
         <h2>Featured Projects</h2>
         <div class="projects-grid">
+            <div class="project-card featured">
+                <h3>GPU-Accelerated Exact Vector Search</h3>
+                <p class="project-meta">UW–Madison · High Performance Computing (Prof. Tsung-Wei Huang) · Fall 2026 · 5-member team</p>
+                <p>An exact k-nearest-neighbor search engine on SIFT1M (1M × 128-d vectors), taken through six versions from serial C++ to CUDA Tensor Cores, with each speedup explained by a roofline model. L2 distance is rewritten as a tiled GEMM in CUDA with shared-memory tiling, 8×8 register blocking, float4 vectorized loads and double buffering. Profiling with Nsight Compute raised arithmetic intensity from 0.74 to 32.7 FLOP/byte, at 82% of DRAM bandwidth, without changing recall.</p>
+                <div class="stat-row">
+                    <div class="stat"><strong>34.5×</strong><span>over naive CUDA (13.9K queries/s)</span></div>
+                    <div class="stat"><strong>9.2 TFLOP/s</strong><span>50% of FP32 peak</span></div>
+                    <div class="stat"><strong>1.25×</strong><span>of cuBLAS SGEMM</span></div>
+                </div>
+                <div class="tech-tags">
+                    <span class="tech-tag">CUDA</span>
+                    <span class="tech-tag">C++</span>
+                    <span class="tech-tag">Tensor Cores</span>
+                    <span class="tech-tag">Nsight Compute</span>
+                    <span class="tech-tag">Roofline Model</span>
+                    <span class="tech-tag">GEMM</span>
+                </div>
+                <!-- GPU_PROJECT_LINKS: add GitHub / report links here -->
+            </div>
+
             <div class="project-card">
                 <h3>AI Compiler & Model Optimization for AMD Ryzen AI</h3>
-                <p>Contributed to the development of Windows AI Compiler enabling DNNs to run on AMD's Ryzen AI processors with XDNA NPUs for Microsoft's Copilot+. Developed ONNX model parser, pattern matcher for operator fusion, and implemented transformer model optimization on AI Engine devices. Achieved enhanced throughput and significant power reduction through custom operator development and efficient GenAI model analysis.</p>
+                <p class="project-meta">AMD AI Group · 2024 – 2026</p>
+                <p>Contributed to the Windows AI Compiler that runs DNNs on AMD Ryzen AI processors with XDNA NPUs for Microsoft's Copilot+. Built the ONNX model parser and a pattern matcher for operator fusion, and designed tiling and dataflow scheduling for quantized workloads on the NPU.</p>
                 <div class="tech-tags">
                     <span class="tech-tag">MLIR</span>
                     <span class="tech-tag">ONNX Runtime</span>
                     <span class="tech-tag">C++</span>
-                    <span class="tech-tag">PyTorch</span>
-                    <span class="tech-tag">BFloat16</span>
-                    <span class="tech-tag">Sparse CNN</span>
+                    <span class="tech-tag">BFloat16 / BFP16</span>
+                    <span class="tech-tag">GenAI</span>
                 </div>
-                <a href="https://www.amd.com/en/developer/resources/ryzen-ai-software.html" class="btn" style="display: inline-block;">Learn More →</a>
+                <a href="https://www.amd.com/en/developer/resources/ryzen-ai-software.html" class="btn" style="display: inline-block;" target="_blank" rel="noopener">Learn More →</a>
             </div>
 
             <div class="project-card">
                 <h3>Sparse CNN Deployment on AI Engines</h3>
-                <p>Actively engaged in compiler and kernel development focusing on sparse Convolutional Neural Network deployment for AMD AI Engines. Designed optimization strategies for sparsity patterns, dataflow scheduling, and kernel tiling to maximize performance and efficiency.</p>
+                <p class="project-meta">AMD AI Group · 2020 – 2024</p>
+                <p>Compiler and kernel development for deploying sparse Convolutional Neural Networks on AMD AI Engines: optimization strategies for sparsity patterns, dataflow scheduling and kernel tiling to maximize performance and efficiency.</p>
                 <div class="tech-tags">
                     <span class="tech-tag">Sparse CNN</span>
+                    <span class="tech-tag">TVM</span>
                     <span class="tech-tag">Kernel Optimization</span>
-                    <span class="tech-tag">Dataflow Scheduling</span>
                     <span class="tech-tag">AMD AI Engine</span>
                 </div>
-                <a href="https://arxiv.org/abs/2407.09453" class="btn" style="display: inline-block;">Learn More →</a>
+                <a href="https://arxiv.org/abs/2407.09453" class="btn" style="display: inline-block;" target="_blank" rel="noopener">Learn More →</a>
             </div>
+
             <div class="project-card">
                 <h3>FPGA Implementation of Face Detection</h3>
-                <p>Performed hardware implementation of Viola-Jones pre-trained face detection model on Xilinx ZC706 using Vivado HLS. Optimized algorithms at higher levels and converted to RTL for FPGA deployment with 25 stages and 2913 Haar classifiers.</p>
+                <p class="project-meta">IIT Bombay · B.Tech Project (Prof. Sachin Patkar) · Autumn 2019</p>
+                <p>Hardware implementation of the pre-trained Viola-Jones face detection model on a Xilinx ZC706 using Vivado HLS: 25 stages and 2913 Haar classifiers, optimized at a high level and converted to RTL for the FPGA.</p>
                 <div class="tech-tags">
                     <span class="tech-tag">Vivado HLS</span>
                     <span class="tech-tag">FPGA</span>
                     <span class="tech-tag">C++</span>
                     <span class="tech-tag">Computer Vision</span>
                 </div>
-                <a href="https://drive.google.com/file/d/1_wjyeDIxSqS2i1mKvxyHLk0s6i-irzyI/view?usp=sharing" class="btn" style="display: inline-block;">Learn More →</a>
+                <a href="https://drive.google.com/file/d/1_wjyeDIxSqS2i1mKvxyHLk0s6i-irzyI/view?usp=sharing" class="btn" style="display: inline-block;" target="_blank" rel="noopener">Learn More →</a>
             </div>
-
-
         </div>
     </section>
 
@@ -603,15 +838,28 @@
         <h2>Skills & Technologies</h2>
         <div class="skills-grid">
             <div class="skill-category">
-                <h3>ML Frameworks</h3>
+                <h3>ML Frameworks & Compilers</h3>
                 <div class="skill-list">
-                    <span class="skill-item">ONNX</span>
-                    <span class="skill-item">ONNX Runtime</span>
                     <span class="skill-item">MLIR</span>
                     <span class="skill-item">TVM</span>
-                    <span class="skill-item">TensorFlow</span>
+                    <span class="skill-item">ONNX</span>
+                    <span class="skill-item">ONNX Runtime</span>
                     <span class="skill-item">PyTorch</span>
+                    <span class="skill-item">TensorFlow</span>
+                    <span class="skill-item">Keras</span>
                     <span class="skill-item">Scikit-Learn</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>High Performance Computing</h3>
+                <div class="skill-list">
+                    <span class="skill-item">CUDA</span>
+                    <span class="skill-item">Tensor Cores</span>
+                    <span class="skill-item">OpenMP</span>
+                    <span class="skill-item">Nsight Compute</span>
+                    <span class="skill-item">Roofline Analysis</span>
+                    <span class="skill-item">Tiling & Dataflow Scheduling</span>
                 </div>
             </div>
 
@@ -620,8 +868,9 @@
                 <div class="skill-list">
                     <span class="skill-item">Python</span>
                     <span class="skill-item">C++</span>
-                    <span class="skill-item">Bash</span>
                     <span class="skill-item">C</span>
+                    <span class="skill-item">Bash</span>
+                    <span class="skill-item">Verilog</span>
                     <span class="skill-item">VHDL</span>
                     <span class="skill-item">Assembly</span>
                 </div>
@@ -630,12 +879,13 @@
             <div class="skill-category">
                 <h3>Tools & Platforms</h3>
                 <div class="skill-list">
+                    <span class="skill-item">AMD XDNA NPUs</span>
+                    <span class="skill-item">AMD AI Engine</span>
                     <span class="skill-item">AMD Vitis AI</span>
-                    <span class="skill-item">MATLAB</span>
-                    <span class="skill-item">Visual Studio</span>
                     <span class="skill-item">Vivado HLS</span>
-                    <span class="skill-item">AMD XDNA - AI Engine</span>
-                    <span class="skill-item">Xilinx Zedboard - FPGA</span>
+                    <span class="skill-item">Quartus Prime</span>
+                    <span class="skill-item">MATLAB</span>
+                    <span class="skill-item">Xilinx ZC706 / DE0-Nano FPGA</span>
                 </div>
             </div>
         </div>
@@ -656,12 +906,12 @@
         <div class="contact-content">
             <p>I'm always interested in hearing about new projects, collaborations, and opportunities in AI/ML. Feel free to reach out!</p>
             <div class="social-links">
-                <a href="https://github.com/niteshpi" class="social-link" title="GitHub">
+                <a href="https://github.com/niteshpi" target="_blank" rel="noopener" class="social-link" title="GitHub">
                     <svg width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
                         <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
                     </svg>
                 </a>
-                <a href="https://linkedin.com/in/niteshpipralia" class="social-link" title="LinkedIn">
+                <a href="https://linkedin.com/in/niteshpipralia" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
                     <svg width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
                         <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.715-.52-1.248-1.342-1.248-.822 0-1.359.532-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
                     </svg>
@@ -732,7 +982,7 @@
             });
         }, observerOptions);
 
-        document.querySelectorAll('.project-card, .skill-category').forEach(el => {
+        document.querySelectorAll('.project-card, .skill-category, .timeline-item').forEach(el => {
             observer.observe(el);
         });
     </script>
